@@ -1,0 +1,29 @@
+name: Update
+
+# Keeps Formula/cmpsr.rb at the newest release of compressor-app/compressor-cli.
+# Runs every hour and on demand; commits only when the formula changed.
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh update.sh
+      - name: Commit
+        run: |
+          if [ -n "$(git status --porcelain Formula)" ]; then
+            version="$(sed -n 's/^  version "\(.*\)"/\1/p' Formula/cmpsr.rb)"
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add Formula
+            git commit -m "cmpsr $version"
+            git push
+          fi
