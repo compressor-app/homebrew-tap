@@ -1,31 +1,31 @@
-# Written by update.sh from the release v1.0.1. Do not edit by hand.
+# Written by update.sh from the release v1.0.2. Do not edit by hand.
 class Cmpsr < Formula
   desc "Compress and convert images, video, audio and documents with Compressor"
   homepage "https://compressor.app/docs/api/cli"
-  version "1.0.1"
+  version "1.0.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/compressor-app/compressor-cli/releases/download/v1.0.1/cmpsr-darwin-arm64.tar.gz"
-      sha256 "43b02b828ea93961f017bf662c18ca11f1480054fcfb20d9862c9e2448b828b2"
+      url "https://github.com/compressor-app/compressor-cli/releases/download/v1.0.2/cmpsr-darwin-arm64.tar.gz"
+      sha256 "9dc275a7cc5cdd65d7570827943d6fe425fc50f8fb496476cf56871759b0547f"
     end
 
     on_intel do
-      url "https://github.com/compressor-app/compressor-cli/releases/download/v1.0.1/cmpsr-darwin-x64.tar.gz"
-      sha256 "b5ebce0156cf54e5878215c49449d8f02097fba95698be42167c79da3f2d9cbc"
+      url "https://github.com/compressor-app/compressor-cli/releases/download/v1.0.2/cmpsr-darwin-x64.tar.gz"
+      sha256 "bfb8bd5e6da4a32a2e7d2bdac0d126320f9e6473f0f10841ffa25c7c940eec04"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/compressor-app/compressor-cli/releases/download/v1.0.1/cmpsr-linux-arm64.tar.gz"
-      sha256 "308734140f83a4bb9f391ddff0ba78d1dd1ce8a1be19a314c66573b4a65ef4a0"
+      url "https://github.com/compressor-app/compressor-cli/releases/download/v1.0.2/cmpsr-linux-arm64.tar.gz"
+      sha256 "e0548c91c777142402cf85da0fcb9b3aa463abef14a6b1b0bbf5046b92af4226"
     end
 
     on_intel do
-      url "https://github.com/compressor-app/compressor-cli/releases/download/v1.0.1/cmpsr-linux-x64.tar.gz"
-      sha256 "98c20fcdd7c2892b37ca1a3bbfa4fc5fbbe9362be8807f9de8ef8f9b9316787e"
+      url "https://github.com/compressor-app/compressor-cli/releases/download/v1.0.2/cmpsr-linux-x64.tar.gz"
+      sha256 "5c4ae51c2403d8b0a75ccae6c642df20e64b49cbe8078442f8d4df4894697df3"
     end
   end
 
