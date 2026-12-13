@@ -1,5 +1,7 @@
 # Homebrew tap for Compressor
 
+> **Try Compressor free.** Every account starts with 200 MB of compression and full API access. No credit card needed. [Create a free account](https://app.compressor.app/signup?utm_source=github&utm_medium=readme&utm_campaign=homebrew-tap)
+
 ```bash
 brew install compressor-app/tap/cmpsr
 ```
